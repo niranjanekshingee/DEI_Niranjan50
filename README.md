@@ -2,8 +2,8 @@
 
 **Institution:** School of Artificial Intelligence, MIT-ADT University (Rajbaug, Loni-Kalbhor, Pune)
 
-**Name:** SAIRAJ PAWAR
-**Roll No.:** 51
+**Name:** NIRANJAN EKSHINGE
+**Roll No.:** 50
 
 This repository contains the source code, circuit connections, and expected outputs for the Arduino and ESP32 laboratory experiments.
 
